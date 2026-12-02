@@ -1,6 +1,6 @@
 {
     "name": "@zoominfo/n8n-nodes-zoominfo",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "description": "n8n community node for the ZoomInfo GTM API: contact and company search and enrichment, intent, scoops, news, and usage",
     "license": "MIT",
     "homepage": "https://github.com/Zoominfo/n8n-nodes-zoominfo#readme",
