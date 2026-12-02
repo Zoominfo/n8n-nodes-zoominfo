@@ -404,7 +404,7 @@ Releases are cut by semantic-release from `.github/workflows/release.yml`
 (**Actions → Release → Run workflow**), which derives the version from the
 Conventional Commit messages since the last release and publishes to npm with a
 provenance attestation. n8n does not accept verified nodes published from a local
-machine, and `prepublishOnly` blocks one.
+machine, so never run `npm publish` locally.
 
 ## Roadmap
 

@@ -107,9 +107,10 @@ works out the version, publishes to npm with a provenance attestation, commits
 the bump back to `main`, and opens the GitHub Release. If nothing since the last
 release warrants one, it exits without doing anything.
 
-Do **not** run `npm publish` locally. `prepublishOnly` blocks it, and a package
-published from a laptop carries no provenance, which disqualifies it from n8n
-verification.
+Do **not** run `npm publish` locally. Only the Release workflow publishes: a
+package published from a laptop carries no provenance, which disqualifies it from
+n8n verification. (There is no `prepublishOnly` guard, so nothing but this rule
+stops a local publish.)
 
 `CHANGELOG.md` is **not** generated. No changelog plugin is configured, so update
 it by hand in the same PR as the change it describes.
