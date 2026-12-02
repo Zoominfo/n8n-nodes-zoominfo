@@ -1,20 +1,6 @@
 # Changelog
 
-## Unreleased
-
-### Copilot API
-
-Adds the first Copilot (`/gtm/copilot/v1`) endpoints. Same host and credential, but a
-different path prefix, so these operations set `baseURL` on their own request and the
-Data API operations are unchanged. All are GETs with individual fields rather than an
-Attributes JSON object.
-
-- **Contact**: Get Lookalikes and Get Recommendations.
-- **Company**: Get Lookalikes (by Company ID or Name, with same revenue range / country
-  / industry / employee range filters).
-- These need a scope the DevPortal app may not hold yet (`api:recommendations:read`)
-  and an account role to match; see the README's *Copilot operations*. Apps connected
-  before the scope was enabled must be reconnected.
+## 1.3.0
 
 ### Configurable base URL
 
@@ -29,6 +15,22 @@ for existing credentials.
   required `filter[entity]` and `filter[fieldType]`) instead of `GET /users/usage`.
   Both are credit-free, but the lookup returns static reference data rather than
   the account's credit usage.
+
+## 1.2.0
+
+### Copilot API
+
+Adds the first Copilot (`/gtm/copilot/v1`) endpoints. Same host and credential, but a
+different path prefix, so these operations set `baseURL` on their own request and the
+Data API operations are unchanged. All are GETs with individual fields rather than an
+Attributes JSON object.
+
+- **Contact**: Get Lookalikes and Get Recommendations.
+- **Company**: Get Lookalikes (by Company ID or Name, with same revenue range / country
+  / industry / employee range filters).
+- These need a scope the DevPortal app may not hold yet (`api:recommendations:read`)
+  and an account role to match; see the README's *Copilot operations*. Apps connected
+  before the scope was enabled must be reconnected.
 
 ## 1.1.0
 
